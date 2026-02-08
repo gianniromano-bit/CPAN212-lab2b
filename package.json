@@ -1,0 +1,15 @@
+{
+  "name": "lab2-async",
+  "version": "1.0.0",
+  "description": "Lab 2 Part B - Asynchronous Programming",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["async", "promises", "callbacks"],
+  "author": "John",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

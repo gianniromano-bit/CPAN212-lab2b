@@ -1,0 +1,4 @@
+This is a sample file being read asynchronously using fs.promises.
+Student: Gianni
+Course: CPAN 212
+Lab: 2b
